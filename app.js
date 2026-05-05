@@ -177,7 +177,7 @@ app.post("/loginSubmit", async (req, res) => {
 
 app.get("/members", (req, res) => {
     if (!req.session.authenticated) {
-        res.redirect("/login");
+        res.redirect("/");
         return;
     } else {
         var name = req.session.name;
